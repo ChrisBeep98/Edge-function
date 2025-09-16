@@ -1,0 +1,7 @@
+# supabase/config.toml
+project_id = "nevado-trek"
+[api]
+port = 8000
+
+[functions.nevado-trek-api]
+verify_jwt = false
